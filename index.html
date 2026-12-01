@@ -386,7 +386,17 @@ body{background:
 @keyframes cair{to{transform:translateY(105vh) translateX(30px)}}
 @media (prefers-reduced-motion:reduce){.neve{display:none}}
 </style>
-<!-- /NATAL --><style id="barra-presente-css">
+<!-- /NATAL --><style id="natal-grande">
+.natal-grande-selo{display:flex!important;flex-direction:column;align-items:center;width:100%;text-align:center;
+  padding:18px 16px!important;border-radius:18px!important;letter-spacing:.04em!important;margin-bottom:24px!important;
+  border:2px solid #E0B055!important;box-shadow:0 0 0 4px rgba(200,16,46,.25),0 14px 40px rgba(200,16,46,.35)}
+.natal-grande-selo .ng1{font-family:var(--font-accent);font-size:clamp(30px,8vw,46px);font-weight:900;line-height:1.05;text-transform:none;letter-spacing:0;color:#fff}
+.natal-grande-selo .ng2{margin-top:8px;font-size:14px;letter-spacing:.06em;color:#FFE9B0}
+.natal-grande-selo .ng2 b{color:#fff;font-variant-numeric:tabular-nums}
+.top-bar{font-size:14px!important;padding:11px 12px!important}
+.bf-oferta-tag{font-size:15px!important;padding:8px 16px!important}
+.bf-oferta-prazo{font-size:15px!important}
+</style><style id="barra-presente-css">
 #barra-presente{position:fixed;left:0;right:0;bottom:0;z-index:98;display:flex;align-items:center;justify-content:center;gap:12px;
   padding:10px 44px 10px 14px;background:#B3202A;border-top:2px solid #E0B055;color:#fff;font-size:15px;font-weight:600;
   transform:translateY(110%);transition:transform .4s ease}
@@ -463,7 +473,7 @@ body.com-barra .floating-cta{bottom:78px}
         <div class="container">
             <div class="hero-grid">
                 <div>
-                    <div class="bf-selo">PROMOÇÃO DE NATAL · ATÉ 20/12</div>
+                    <div class="bf-selo natal-grande-selo"><span class="ng1">Promoção de Natal</span><span class="ng2">Só até 20/12 · termina em <b class="bf-prazo"><span id="bf-relogio3"></span></b></span></div>
                     <div class="hero-badge"><span class="dot"></span> Curso Online — Acesso Imediato</div>
                     <h1>Do Zero ao Atendimento <span class="gradient-text">High-Ticket</span> com <span class="gradient-text">Thai Massage</span></h1>
                     <div class="hero-img-wrapper hero-img-mobile" style="margin-bottom: 48px;">
@@ -1203,7 +1213,7 @@ body.com-barra .floating-cta{bottom:78px}
 (function(){
   // NATAL 2026: prazo real e igual para todos, 20/12/2026 23:59 (Brasília)
   var FIM=Date.parse("2026-12-20T23:59:59-03:00");
-  var alvos=["bf-relogio","bf-relogio2"]; function dd(n){return n<10?"0"+n:""+n} var timer;
+  var alvos=["bf-relogio","bf-relogio2","bf-relogio3"]; function dd(n){return n<10?"0"+n:""+n} var timer;
   function pinta(){
     var ms=FIM-Date.now();
     if(ms<=0){var cx=document.querySelectorAll(".bf-prazo");for(var i=0;i<cx.length;i++)cx[i].textContent="Promoção de Natal encerrada";clearInterval(timer);return}
