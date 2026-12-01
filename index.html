@@ -221,18 +221,18 @@
     <script
         type="application/ld+json"> { "@context": "https://schema.org", "@type": "Course", "name": "Curso de Thai Massage", "description": "Curso completo de Massagem Tailandesa.", "provider": { "@type": "Person", "name": "Arnoldo Benkenstein" } } </script>
 <!-- ============================================================
-     CARA DE BLACK FRIDAY — bloco único, some inteiro em 31/12/2026.
-     Para tirar: apagar daqui ate a marca de fim da Black Friday.
+     TEMA ESCURO E DOURADO (veio da Black November; no Natal o fundo fica verde).
+     
      Não mexe em preço, link de checkout nem estrutura da página:
      só troca as cores (as variáveis do :root) e acrescenta o
      contador, o selo do hero e as fitas dos cartões.
      ============================================================ -->
 <style id="bf-tema">
 :root{
-  --bg-body:#0C0A09; --bg-card:#17120F; --bg-card-hover:#1F1813;
+  --bg-body:#0A1A13; --bg-card:#13291F; --bg-card-hover:#1A3528;
   --primary:#E0B055; --secondary:#C68E62; --accent:#8A7556;
   --text-main:#F7F2E8; --text-secondary:#C3B8A6; --text-muted:#8A8073;
-  --white:#17120F;
+  --white:#13291F;
   --shadow-soft:0 14px 40px rgba(0,0,0,.55);
   --bf-ouro:#E0B055; --bf-ouro-claro:#F3D79A; --bf-risco:#D4756A;
 }
@@ -242,7 +242,7 @@ body{background:
   var(--bg-body)}
 .glass{border-color:rgba(224,176,85,.16)}
 .glass:hover{border-color:var(--bf-ouro);box-shadow:0 18px 46px rgba(224,176,85,.14)}
-.navbar{background:rgba(12,10,9,.92);border-bottom:1px solid rgba(224,176,85,.18)}
+.navbar{background:rgba(10,26,19,.92);border-bottom:1px solid rgba(224,176,85,.18)}
 .nav-links a{color:var(--text-secondary)}
 .nav-cta{background:var(--bf-ouro);color:#15100C;box-shadow:0 6px 18px rgba(224,176,85,.3)}
 .nav-cta:hover{background:var(--bf-ouro-claro);color:#15100C}
@@ -259,9 +259,9 @@ body{background:
 .bf-selo{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:9px 18px;
   border-radius:50px;background:linear-gradient(135deg,#E0B055,#F3D79A);color:#15100C;
   font-weight:900;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}
-.hero-img-frame{border-color:#17120F}
-.hero-quote{background:#17120F;border-color:rgba(224,176,85,.18)}
-.hero-stats{background:#17120F;border:1px solid rgba(224,176,85,.14)}
+.hero-img-frame{border-color:#13291F}
+.hero-quote{background:#13291F;border-color:rgba(224,176,85,.18)}
+.hero-stats{background:#13291F;border:1px solid rgba(224,176,85,.14)}
 
 /* botões */
 .cta-btn{background:linear-gradient(135deg,#E0B055,#C68E62);color:#15100C;
@@ -275,27 +275,27 @@ body{background:
 /* seções e detalhes */
 .section-label{color:var(--bf-ouro)}
 .neon-divider{background:rgba(224,176,85,.14)}
-.bg-alt{background:#0A0807}
-.faq-item{background:#17120F;border-color:rgba(224,176,85,.12)}
-.testimonial-card{background:#17120F;border-color:rgba(224,176,85,.12)}
+.bg-alt{background:#08150F}
+.faq-item{background:#13291F;border-color:rgba(224,176,85,.12)}
+.testimonial-card{background:#13291F;border-color:rgba(224,176,85,.12)}
 .trust-pill{background:rgba(224,176,85,.07);border-color:rgba(224,176,85,.2);color:var(--text-secondary)}
 .guarantee-banner{background:rgba(224,176,85,.05);border-color:var(--bf-ouro)}
-.guarantee-banner:hover{background:#17120F}
+.guarantee-banner:hover{background:#13291F}
 .guarantee-banner-icon{color:var(--bf-ouro)}
 .footer{border-top-color:rgba(224,176,85,.14)}
 .footer-socials a{background:rgba(224,176,85,.08);border-color:rgba(224,176,85,.18);color:var(--text-secondary)}
 .footer-socials a:hover{background:var(--bf-ouro);border-color:var(--bf-ouro);color:#15100C}
-.module-img::after,.forma-img::after{background:linear-gradient(to top,#17120F,transparent 60%)}
+.module-img::after,.forma-img::after{background:linear-gradient(to top,#13291F,transparent 60%)}
 .audience-icon.teal,.audience-icon.blue{background:rgba(224,176,85,.1);color:var(--bf-ouro)}
 .audience-icon.magenta{background:rgba(198,142,98,.12);color:var(--secondary)}
 .audience-icon.purple{background:rgba(138,117,86,.14);color:var(--accent)}
 .tag-teal{background:var(--bf-ouro);color:#15100C}
 
-/* cartões de preço: fita de Black Friday nos dois planos em promoção */
-.price-card{background:#17120F}
+/* cartões de preço: fita de Natal no plano anual */
+.price-card{background:#13291F}
 .price-card.featured{border-color:var(--bf-ouro);box-shadow:0 22px 56px rgba(224,176,85,.18)}
 .price-card.premium{border-color:rgba(198,142,98,.6)}
-.price-badge.secondary{background:#17120F;border-color:rgba(224,176,85,.35);color:var(--bf-ouro-claro)}
+.price-badge.secondary{background:#13291F;border-color:rgba(224,176,85,.35);color:var(--bf-ouro-claro)}
 .price-badge.primary{background:linear-gradient(135deg,#E0B055,#F3D79A);color:#15100C}
 .price-card .amount,.price-card .currency,.price-card .cents,.price-card .gradient-text{color:var(--bf-ouro-claro)}
 .price-card p s{color:var(--bf-risco);text-decoration-thickness:2px;opacity:.95}
@@ -306,10 +306,9 @@ body{background:
 .pricing-grid .price-card:nth-child(2){padding-top:54px}
 .pricing-grid .price-card:nth-child(1)::before,
 .pricing-grid .price-card:nth-child(2)::before{
-  content:"BLACK DECEMBER · 50% OFF";position:absolute;top:18px;left:50%;transform:translateX(-50%);
-  background:#000;color:var(--bf-ouro-claro);border:1px solid rgba(224,176,85,.55);
+  content:"PROMOÇÃO DE NATAL";position:absolute;top:18px;left:50%;transform:translateX(-50%);
+  background:#B3202A;color:#fff;border:1px solid rgba(243,215,154,.6);
   padding:5px 14px;border-radius:50px;font-size:10.5px;font-weight:900;letter-spacing:.14em;white-space:nowrap}
-.pricing-grid .price-card:nth-child(2)::before{content:"BLACK DECEMBER · 34% OFF"}
 
 /* o botão do vitalício vem com verde no style do HTML: aqui ele entra no dourado */
 .price-card.featured .cta-btn{background:linear-gradient(135deg,#E0B055,#F3D79A)!important;
@@ -328,7 +327,7 @@ body{background:
   .pricing-grid .price-card:nth-child(2)::before{font-size:9.5px;padding:5px 11px}
 }
 /* CAIXA DA OFERTA NO HERO — a pessoa vê o preço antes de rolar */
-.bf-oferta{margin:0 0 32px;padding:22px 24px;border-radius:22px;background:#17120F;
+.bf-oferta{margin:0 0 32px;padding:22px 24px;border-radius:22px;background:#13291F;
   border:1px solid rgba(224,176,85,.45);box-shadow:0 18px 46px rgba(0,0,0,.5)}
 .bf-oferta-topo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 .bf-oferta-tag{background:linear-gradient(135deg,#E0B055,#F3D79A);color:#15100C;font-weight:900;
@@ -373,14 +372,94 @@ body{background:
 .price-card.plano-anual .cta-btn-secondary{background:linear-gradient(135deg,#E0B055,#F3D79A);color:#15100C;border-color:transparent;box-shadow:0 12px 30px rgba(224,176,85,.35)}
 .price-card.plano-anual .cta-btn-secondary:hover{background:linear-gradient(135deg,#F3D79A,#FFF0C9)}
 </style>
-<!-- /BLACK FRIDAY -->
+<!-- /TEMA ESCURO -->
+<style id="natal-tema">
+/* NATAL 2026 (01/12 a 20/12): vermelho natalino nas faixas, neve caindo, prazo real 20/12 */
+.top-bar{background:#B3202A;color:#FFE9B0;border-bottom:2px solid #E0B055}
+.top-bar b{color:#fff}
+.bf-selo{background:linear-gradient(135deg,#C8102E,#8E1520);color:#fff;border:1px solid rgba(243,215,154,.7)}
+.bf-oferta{border:2px solid #C8102E;box-shadow:0 0 0 4px rgba(224,176,85,.18),0 18px 46px rgba(0,0,0,.5)}
+.bf-oferta-tag{background:linear-gradient(135deg,#C8102E,#8E1520);color:#fff}
+.natal-presente{display:block;margin-top:12px;text-align:center;font-size:15px;color:#FFE9B0;text-decoration:underline}
+.neve{position:fixed;inset:0;pointer-events:none;z-index:99;overflow:hidden}
+.neve i{position:absolute;top:-12px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.75;animation:cair linear infinite}
+@keyframes cair{to{transform:translateY(105vh) translateX(30px)}}
+@media (prefers-reduced-motion:reduce){.neve{display:none}}
+</style>
+<!-- /NATAL --><style id="natal-grande">
+.natal-grande-selo{display:flex!important;flex-direction:column;align-items:center;width:100%;text-align:center;
+  padding:18px 16px!important;border-radius:18px!important;letter-spacing:.04em!important;margin-bottom:24px!important;
+  border:2px solid #E0B055!important;box-shadow:0 0 0 4px rgba(200,16,46,.25),0 14px 40px rgba(200,16,46,.35)}
+.natal-grande-selo .ng1{font-family:var(--font-accent);font-size:clamp(30px,8vw,46px);font-weight:900;line-height:1.05;text-transform:none;letter-spacing:0;color:#fff}
+.natal-grande-selo .ng2{margin-top:8px;font-size:14px;letter-spacing:.06em;color:#FFE9B0}
+.natal-grande-selo .ng2 b{color:#fff;font-variant-numeric:tabular-nums}
+.top-bar{font-size:14px!important;padding:11px 12px!important}
+.bf-oferta-tag{font-size:15px!important;padding:8px 16px!important}
+.bf-oferta-prazo{font-size:15px!important}
+</style><style id="barra-presente-css">
+#barra-presente{position:fixed;left:0;right:0;bottom:0;z-index:98;display:flex;align-items:center;justify-content:center;gap:12px;
+  padding:10px 44px 10px 14px;background:#B3202A;border-top:2px solid #E0B055;color:#fff;font-size:15px;font-weight:600;
+  transform:translateY(110%);transition:transform .4s ease}
+#barra-presente.mostra{transform:translateY(0)}
+#barra-presente a.ver{background:#F3D79A;color:#15100C;padding:7px 16px;border-radius:50px;font-weight:800;text-decoration:none;white-space:nowrap}
+#barra-presente button{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:6px;opacity:.8}
+body.com-barra .whatsapp-float{bottom:72px!important}
+body.com-barra .floating-cta{bottom:78px}
+</style><style id="zap-discreto">.whatsapp-float{width:42px!important;height:42px!important;font-size:20px!important;opacity:.45;animation:none!important;box-shadow:none!important;bottom:16px!important;right:16px!important}.whatsapp-float:hover{opacity:1}</style>
+<style id="natal-faixa">
+.faixa-natal{position:relative;height:112px;overflow:hidden;background:linear-gradient(#08150F,#0E2419);border-top:2px solid #B3202A;border-bottom:2px solid #E0B055}
+.faixa-presentes{position:absolute;left:0;right:0;bottom:4px;width:100%;height:90px}
+.noel-anda{position:absolute;bottom:6px;left:-100px;animation:noelAnda 16s linear infinite}
+.noel-anda .noel{display:block;animation:noelPula .5s ease-in-out infinite alternate}
+@keyframes noelAnda{to{transform:translateX(calc(100vw + 200px))}}
+@keyframes noelPula{to{transform:translateY(-5px) rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){.noel-anda{left:50%;animation:none}.noel-anda .noel{animation:none}}
+</style>
+<style id="natal-presentes">
+/* NATAL: bônus viram presentes que abrem quando aparecem na tela */
+.deliverable-card{border:1px dashed rgba(224,176,85,.45);align-items:center}
+.presente{position:relative;width:70px;height:78px;flex-shrink:0;animation:balanca 3s ease-in-out infinite}
+.presente.p1{--cor:#C8102E;--cor2:#A50D26;--fita:#F3D79A}
+.presente.p2{--cor:#1E7A4C;--cor2:#17633D;--fita:#E8343F}
+.presente.p3{--cor:#E0B055;--cor2:#C99A3E;--fita:#C8102E}
+.presente .caixa{position:absolute;left:8px;right:8px;bottom:0;height:42px;border-radius:5px;
+  background:linear-gradient(90deg,transparent 43%,var(--fita) 43%,var(--fita) 57%,transparent 57%),var(--cor)}
+.presente .tampa{position:absolute;left:3px;right:3px;bottom:40px;height:14px;border-radius:4px;z-index:2;
+  background:linear-gradient(90deg,transparent 43%,var(--fita) 43%,var(--fita) 57%,transparent 57%),var(--cor2);
+  transform-origin:0% 100%}
+.presente .tampa::before,.presente .tampa::after{content:"";position:absolute;bottom:12px;width:13px;height:10px;
+  border:3px solid var(--fita);border-radius:50%}
+.presente .tampa::before{left:calc(50% - 16px);transform:rotate(-25deg)}
+.presente .tampa::after{left:calc(50% + 0px);transform:rotate(25deg)}
+.presente .mimo{position:absolute;left:50%;bottom:20px;z-index:1;font-size:24px;color:#FFE9B0;
+  transform:translate(-50%,0) scale(.3);opacity:0;text-shadow:0 0 12px rgba(243,215,154,.8)}
+.reveal.visible .presente .tampa{animation:abre .7s ease-out .5s forwards}
+.reveal.visible .presente .mimo{animation:sai .7s ease-out .8s forwards}
+@keyframes abre{to{transform:translate(-10px,-14px) rotate(-38deg)}}
+@keyframes sai{to{transform:translate(-50%,-30px) scale(1);opacity:1}}
+@keyframes balanca{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-5deg)}90%{transform:rotate(5deg)}95%{transform:rotate(-3deg)}}
+/* luzinhas de Natal embaixo da faixa */
+.luzes{display:flex;justify-content:space-between;padding:0 6px;height:16px;background:#0A1A13;
+  background-image:linear-gradient(#2d4a3a,#2d4a3a);background-size:100% 1px;background-repeat:no-repeat;background-position:0 3px}
+.luzes i{width:7px;height:10px;margin-top:4px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);
+  box-shadow:0 0 8px var(--c);animation:pisca 1.4s ease-in-out infinite alternate}
+.luzes i:nth-child(4n+1){--c:#FF3B47}.luzes i:nth-child(4n+2){--c:#F3D79A;animation-delay:.35s}
+.luzes i:nth-child(4n+3){--c:#3DDC84;animation-delay:.7s}.luzes i:nth-child(4n){--c:#FFFFFF;animation-delay:1.05s}
+@keyframes pisca{from{opacity:.35;box-shadow:none}to{opacity:1}}
+/* toques de Natal */
+.section-label::before{content:"★ ";color:#E8343F}
+.hero-img-frame{border-color:#B3202A}
+.price-card.plano-anual{border-color:#C8102E;box-shadow:0 0 0 4px rgba(224,176,85,.25),0 22px 56px rgba(200,16,46,.25)}
+@media (prefers-reduced-motion:reduce){.presente,.luzes i{animation:none}.presente .mimo{opacity:1;transform:translate(-50%,-30px) scale(1)}.presente .tampa{transform:translate(-10px,-14px) rotate(-38deg)}}
+</style>
 
 </head>
 
 <body>
     <header class="sticky-header">
-        <div class="top-bar"><b>BLACK DECEMBER</b> &nbsp;·&nbsp; até 50% de desconto &nbsp;·&nbsp; <span class="bf-prazo">termina em&nbsp;<span id="bf-relogio">—</span></span>
+        <div class="top-bar"><b>PROMOÇÃO DE NATAL</b> &nbsp;·&nbsp; 12x de R$ 10,03 &nbsp;·&nbsp; <span class="bf-prazo">termina em&nbsp;<span id="bf-relogio">—</span></span>
             </div>
+        <div class="luzes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <nav class="navbar">
             <div class="container">
                 <div class="nav-logo"><span class="gradient-text">Arnoldo Benkentein</span> Massage</div>
@@ -394,7 +473,7 @@ body{background:
         <div class="container">
             <div class="hero-grid">
                 <div>
-                    <div class="bf-selo">BLACK DECEMBER · ATÉ 50% OFF</div>
+                    <div class="bf-selo natal-grande-selo"><span class="ng1">Promoção de Natal</span><span class="ng2">Só até 20/12 · termina em <b class="bf-prazo"><span id="bf-relogio3"></span></b></span></div>
                     <div class="hero-badge"><span class="dot"></span> Curso Online — Acesso Imediato</div>
                     <h1>Do Zero ao Atendimento <span class="gradient-text">High-Ticket</span> com <span class="gradient-text">Thai Massage</span></h1>
                     <div class="hero-img-wrapper hero-img-mobile" style="margin-bottom: 48px;">
@@ -411,7 +490,7 @@ body{background:
                     </p>
                     <div class="bf-oferta">
                         <div class="bf-oferta-topo">
-                            <span class="bf-oferta-tag">BLACK DECEMBER</span>
+                            <span class="bf-oferta-tag">NATAL</span>
                             <span class="bf-oferta-prazo bf-prazo">termina em <b id="bf-relogio2">—</b></span>
                         </div>
                         <div class="bf-unica">
@@ -420,6 +499,7 @@ body{background:
                             <span class="bf-avista">ou R$ 97 à vista no Pix</span>
                         </div>
                         <a href="#investimento" class="cta-btn"><i class="fas fa-bolt"></i> <span>COMEÇAR AGORA — <span style="white-space:nowrap">12x de R$ 10,03</span></span></a>
+                        <a href="https://presente.massagemthai.com.br" class="natal-presente">Quer dar de presente de Natal? Clique aqui</a>
                     </div>
                     <div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:40px;"><a href="#investimento"
                             class="cta-btn"><i class="fas fa-play-circle"></i> Começar Agora</a></div>
@@ -642,56 +722,63 @@ body{background:
         </div>
     </section>
     <hr class="neon-divider">
+    <div class="faixa-natal" aria-hidden="true">
+        <svg class="faixa-presentes" viewBox="0 0 1200 90" preserveAspectRatio="xMidYMax slice"><g transform="translate(6,48)"><rect y="8" width="34" height="30" rx="3" fill="#C8102E"/><rect x="-2" width="38" height="10" rx="2" fill="#C8102E" opacity=".85"/><rect x="13" width="8" height="38" fill="#F3D79A"/><ellipse cx="10" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/><ellipse cx="24" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/></g><g transform="translate(62,56)"><rect y="8" width="26" height="22" rx="3" fill="#1E7A4C"/><rect x="-2" width="30" height="10" rx="2" fill="#1E7A4C" opacity=".85"/><rect x="9" width="8" height="30" fill="#E8343F"/><ellipse cx="6" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/><ellipse cx="20" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/></g><g transform="translate(118,40)"><rect y="8" width="40" height="38" rx="3" fill="#E0B055"/><rect x="-2" width="44" height="10" rx="2" fill="#E0B055" opacity=".85"/><rect x="16" width="8" height="46" fill="#C8102E"/><ellipse cx="13" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/><ellipse cx="27" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/></g><g transform="translate(176,52)"><rect y="8" width="30" height="26" rx="3" fill="#F7F2E8"/><rect x="-2" width="34" height="10" rx="2" fill="#F7F2E8" opacity=".85"/><rect x="11" width="8" height="34" fill="#1E7A4C"/><ellipse cx="8" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/><ellipse cx="22" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/></g><g transform="translate(232,48)"><rect y="8" width="34" height="30" rx="3" fill="#C8102E"/><rect x="-2" width="38" height="10" rx="2" fill="#C8102E" opacity=".85"/><rect x="13" width="8" height="38" fill="#F3D79A"/><ellipse cx="10" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/><ellipse cx="24" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/></g><g transform="translate(288,56)"><rect y="8" width="26" height="22" rx="3" fill="#1E7A4C"/><rect x="-2" width="30" height="10" rx="2" fill="#1E7A4C" opacity=".85"/><rect x="9" width="8" height="30" fill="#E8343F"/><ellipse cx="6" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/><ellipse cx="20" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/></g><g transform="translate(336,40)"><rect y="8" width="40" height="38" rx="3" fill="#E0B055"/><rect x="-2" width="44" height="10" rx="2" fill="#E0B055" opacity=".85"/><rect x="16" width="8" height="46" fill="#C8102E"/><ellipse cx="13" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/><ellipse cx="27" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/></g><g transform="translate(406,52)"><rect y="8" width="30" height="26" rx="3" fill="#F7F2E8"/><rect x="-2" width="34" height="10" rx="2" fill="#F7F2E8" opacity=".85"/><rect x="11" width="8" height="34" fill="#1E7A4C"/><ellipse cx="8" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/><ellipse cx="22" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/></g><g transform="translate(454,48)"><rect y="8" width="34" height="30" rx="3" fill="#C8102E"/><rect x="-2" width="38" height="10" rx="2" fill="#C8102E" opacity=".85"/><rect x="13" width="8" height="38" fill="#F3D79A"/><ellipse cx="10" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/><ellipse cx="24" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/></g><g transform="translate(514,56)"><rect y="8" width="26" height="22" rx="3" fill="#1E7A4C"/><rect x="-2" width="30" height="10" rx="2" fill="#1E7A4C" opacity=".85"/><rect x="9" width="8" height="30" fill="#E8343F"/><ellipse cx="6" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/><ellipse cx="20" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/></g><g transform="translate(562,40)"><rect y="8" width="40" height="38" rx="3" fill="#E0B055"/><rect x="-2" width="44" height="10" rx="2" fill="#E0B055" opacity=".85"/><rect x="16" width="8" height="46" fill="#C8102E"/><ellipse cx="13" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/><ellipse cx="27" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/></g><g transform="translate(624,52)"><rect y="8" width="30" height="26" rx="3" fill="#F7F2E8"/><rect x="-2" width="34" height="10" rx="2" fill="#F7F2E8" opacity=".85"/><rect x="11" width="8" height="34" fill="#1E7A4C"/><ellipse cx="8" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/><ellipse cx="22" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/></g><g transform="translate(684,48)"><rect y="8" width="34" height="30" rx="3" fill="#C8102E"/><rect x="-2" width="38" height="10" rx="2" fill="#C8102E" opacity=".85"/><rect x="13" width="8" height="38" fill="#F3D79A"/><ellipse cx="10" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/><ellipse cx="24" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/></g><g transform="translate(736,56)"><rect y="8" width="26" height="22" rx="3" fill="#1E7A4C"/><rect x="-2" width="30" height="10" rx="2" fill="#1E7A4C" opacity=".85"/><rect x="9" width="8" height="30" fill="#E8343F"/><ellipse cx="6" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/><ellipse cx="20" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/></g><g transform="translate(788,40)"><rect y="8" width="40" height="38" rx="3" fill="#E0B055"/><rect x="-2" width="44" height="10" rx="2" fill="#E0B055" opacity=".85"/><rect x="16" width="8" height="46" fill="#C8102E"/><ellipse cx="13" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/><ellipse cx="27" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/></g><g transform="translate(850,52)"><rect y="8" width="30" height="26" rx="3" fill="#F7F2E8"/><rect x="-2" width="34" height="10" rx="2" fill="#F7F2E8" opacity=".85"/><rect x="11" width="8" height="34" fill="#1E7A4C"/><ellipse cx="8" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/><ellipse cx="22" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/></g><g transform="translate(902,48)"><rect y="8" width="34" height="30" rx="3" fill="#C8102E"/><rect x="-2" width="38" height="10" rx="2" fill="#C8102E" opacity=".85"/><rect x="13" width="8" height="38" fill="#F3D79A"/><ellipse cx="10" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/><ellipse cx="24" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/></g><g transform="translate(966,56)"><rect y="8" width="26" height="22" rx="3" fill="#1E7A4C"/><rect x="-2" width="30" height="10" rx="2" fill="#1E7A4C" opacity=".85"/><rect x="9" width="8" height="30" fill="#E8343F"/><ellipse cx="6" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/><ellipse cx="20" cy="-2" rx="7" ry="4" fill="none" stroke="#E8343F" stroke-width="3"/></g><g transform="translate(1010,40)"><rect y="8" width="40" height="38" rx="3" fill="#E0B055"/><rect x="-2" width="44" height="10" rx="2" fill="#E0B055" opacity=".85"/><rect x="16" width="8" height="46" fill="#C8102E"/><ellipse cx="13" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/><ellipse cx="27" cy="-2" rx="7" ry="4" fill="none" stroke="#C8102E" stroke-width="3"/></g><g transform="translate(1076,52)"><rect y="8" width="30" height="26" rx="3" fill="#F7F2E8"/><rect x="-2" width="34" height="10" rx="2" fill="#F7F2E8" opacity=".85"/><rect x="11" width="8" height="34" fill="#1E7A4C"/><ellipse cx="8" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/><ellipse cx="22" cy="-2" rx="7" ry="4" fill="none" stroke="#1E7A4C" stroke-width="3"/></g><g transform="translate(1128,48)"><rect y="8" width="34" height="30" rx="3" fill="#C8102E"/><rect x="-2" width="38" height="10" rx="2" fill="#C8102E" opacity=".85"/><rect x="13" width="8" height="38" fill="#F3D79A"/><ellipse cx="10" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/><ellipse cx="24" cy="-2" rx="7" ry="4" fill="none" stroke="#F3D79A" stroke-width="3"/></g></svg>
+        <div class="noel-anda"><svg class="noel" viewBox="0 0 90 100" width="90" height="100" aria-hidden="true">
+<rect x="22" y="58" width="46" height="38" rx="14" fill="#C8102E"/><rect x="22" y="74" width="46" height="8" fill="#1A1A1A"/><rect x="39" y="73" width="12" height="10" rx="2" fill="#E0B055"/>
+<rect x="40" y="58" width="10" height="38" fill="#F7F2E8" opacity=".9"/>
+<circle cx="45" cy="40" r="17" fill="#F2C9A5"/>
+<path d="M28 44 Q45 78 62 44 Q55 52 45 50 Q35 52 28 44Z" fill="#FFFFFF"/>
+<ellipse cx="45" cy="47" rx="8" ry="3" fill="#FFFFFF"/>
+<circle cx="39" cy="38" r="2" fill="#2B1B12"/><circle cx="51" cy="38" r="2" fill="#2B1B12"/><circle cx="45" cy="43" r="3" fill="#E8828A"/>
+<path d="M26 30 Q40 2 66 14 L60 28Z" fill="#C8102E"/><rect x="25" y="25" width="40" height="9" rx="4.5" fill="#FFFFFF"/><circle cx="68" cy="14" r="6" fill="#FFFFFF"/>
+<rect x="10" y="62" width="14" height="8" rx="4" fill="#C8102E" transform="rotate(-35 17 66)"/><circle cx="10" cy="56" r="5" fill="#FFFFFF"/>
+</svg></div>
+    </div>
     <section class="section bg-alt">
         <div class="container">
-            <div class="section-header reveal"><span class="section-label">Presentes para você</span>
-                <h2 class="section-title">Bônus <span class="gradient-text">Exclusivos</span></h2>
+            <div class="section-header reveal"><span class="section-label">Embaixo da árvore</span>
+                <h2 class="section-title">Seus <span class="gradient-text">presentes</span></h2>
                 <p class="section-subtitle">Garantindo sua vaga hoje, você ainda recebe:</p>
             </div>
             <div class="deliverable-grid">
                 <div class="glass deliverable-card reveal">
-                    <div class="deliverable-icon" style="background:rgba(91,124,83,0.1);color:var(--primary);"><i
-                            class="fas fa-chair"></i></div>
+                    <div class="presente p1" aria-hidden="true"><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Curso Quick Thai Massage</h3>
                         <p>Thai Massage na cadeira, para atendimentos rápidos em empresas e eventos. Já foi vendido como curso separado; aqui vem junto.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal" style="transition-delay:0.1s">
-                    <div class="deliverable-icon" style="background:rgba(198,142,98,0.1);color:var(--secondary);"><i
-                            class="fas fa-spa"></i></div>
+                    <div class="presente p2" aria-hidden="true"><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Curso Pha Khao Maa</h3>
                         <p>A técnica com o tecido tailandês, que encanta o cliente. Já foi vendido como curso separado; aqui vem junto.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal">
-                    <div class="deliverable-icon" style="background:rgba(91,124,83,0.1);color:var(--primary);"><i
-                            class="fas fa-book-open"></i></div>
+                    <div class="presente p3" aria-hidden="true"><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>E-book das Linhas Sen</h3>
                         <p>As linhas de energia da Thai Massage explicadas, para consultar quando quiser.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal" style="transition-delay:0.1s">
-                    <div class="deliverable-icon" style="background:rgba(198,142,98,0.1);color:var(--secondary);"><i
-                            class="fab fa-whatsapp"></i></div>
+                    <div class="presente p1" aria-hidden="true"><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Grupo Exclusivo de Alunos</h3>
                         <p>Dicas e promoções que só os alunos recebem.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal">
-                    <div class="deliverable-icon" style="background:rgba(198,142,98,0.1);color:var(--secondary);"><i
-                            class="fas fa-ticket-alt"></i></div>
+                    <div class="presente p2" aria-hidden="true"><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Desconto em Presenciais</h3>
                         <p>Cupom exclusivo para quem deseja aprofundar a prática em nossos cursos presenciais.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal" style="transition-delay:0.1s">
-                    <div class="deliverable-icon" style="background:rgba(91,124,83,0.1);color:var(--primary);"><i
-                            class="fas fa-mobile-alt"></i></div>
+                    <div class="presente p3" aria-hidden="true"><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Aplicativo com as Manobras e Apostilas</h3>
                         <p>Consulte as manobras e as apostilas do curso direto no celular, sempre que precisar.</p>
@@ -1124,38 +1211,38 @@ body{background:
 
 <script id="bf-relogio-js">
 (function(){
-  // 48 HORAS POR VISITANTE (11/11/2026). Antes era uma janela de 2 dias igual
-  // para todos que reiniciava sozinha (29/10). Agora: na 1a visita grava no
-  // localStorage quando termina; recarregar a pagina NAO reinicia. Sem
-  // localStorage (aba anonima, bloqueio), conta 48 h a partir do carregamento.
-  var JANELA=48*3600*1000;
-  var CHAVE="bf_expira_v1";
-  var FIM_REAL=Date.parse("2026-12-31T23:59:59-03:00");  // fim da promocao
-  var expira=0;
-  try{ expira=parseInt(localStorage.getItem(CHAVE),10)||0; }catch(e){}
-  if(!expira){
-    expira=Date.now()+JANELA;
-    try{ localStorage.setItem(CHAVE,String(expira)); }catch(e){}
-  }
-  if(expira>FIM_REAL) expira=FIM_REAL;  // nunca passa do fim real da promocao
-  var alvos=["bf-relogio","bf-relogio2"];
-  function dd(n){return n<10?"0"+n:""+n}
-  var timer;
+  // NATAL 2026: prazo real e igual para todos, 20/12/2026 23:59 (Brasília)
+  var FIM=Date.parse("2026-12-20T23:59:59-03:00");
+  var alvos=["bf-relogio","bf-relogio2","bf-relogio3"]; function dd(n){return n<10?"0"+n:""+n} var timer;
   function pinta(){
-    var ms=expira-Date.now();
-    if(ms<=0){
-      // acabou: nada de numero negativo, a frase toma o lugar do "termina em"
-      var cx=document.querySelectorAll(".bf-prazo");
-      for(var i=0;i<cx.length;i++) cx[i].textContent="Oferta encerrada em breve";
-      clearInterval(timer); return;
-    }
-    var s=Math.floor(ms/1000), d=Math.floor(s/86400), hh=Math.floor(s%86400/3600),
-        mm=Math.floor(s%3600/60), ss=s%60;
-    var txt = d>0 ? (d+(d>1?" dias ":" dia ")+dd(hh)+":"+dd(mm)+":"+dd(ss))
-                  : (dd(hh)+":"+dd(mm)+":"+dd(ss));
-    alvos.forEach(function(id){var e=document.getElementById(id); if(e) e.textContent=" "+txt});
+    var ms=FIM-Date.now();
+    if(ms<=0){var cx=document.querySelectorAll(".bf-prazo");for(var i=0;i<cx.length;i++)cx[i].textContent="Promoção de Natal encerrada";clearInterval(timer);return}
+    var s=Math.floor(ms/1000),d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),mm=Math.floor(s%3600/60),ss=s%60;
+    var txt=d>0?(d+(d>1?" dias ":" dia ")+dd(hh)+":"+dd(mm)+":"+dd(ss)):(dd(hh)+":"+dd(mm)+":"+dd(ss));
+    alvos.forEach(function(id){var e=document.getElementById(id);if(e)e.textContent=" "+txt});
   }
-  timer=setInterval(pinta,1000); pinta();
+  timer=setInterval(pinta,1000);pinta();
+  // neve leve (36 flocos)
+  var n=document.createElement("div");n.className="neve";n.setAttribute("aria-hidden","true");
+  for(var k=0;k<36;k++){var f=document.createElement("i");var z=2+Math.random()*5;
+    f.style.cssText="left:"+(Math.random()*100)+"%;width:"+z+"px;height:"+z+"px;animation-duration:"+(7+Math.random()*9)+"s;animation-delay:-"+(Math.random()*16)+"s;opacity:"+(.35+Math.random()*.5);
+    n.appendChild(f)}
+  document.body.appendChild(n);
+})();
+</script>
+
+<div id="barra-presente" role="region" aria-label="Presente de Natal">
+  <span>Dê de presente de Natal</span>
+  <a class="ver" href="https://presente.massagemthai.com.br">Ver como</a>
+  <button type="button" aria-label="Fechar">&times;</button>
+</div>
+<script>
+(function(){
+  var b=document.getElementById("barra-presente"),fechou=false;
+  try{fechou=sessionStorage.getItem("barraPresente")==="x"}catch(e){}
+  b.querySelector("button").onclick=function(){b.classList.remove("mostra");document.body.classList.remove("com-barra");fechou=true;try{sessionStorage.setItem("barraPresente","x")}catch(e){}};
+  function olha(){if(fechou)return;var on=scrollY>window.innerHeight*1.2;b.classList.toggle("mostra",on);document.body.classList.toggle("com-barra",on)}
+  addEventListener("scroll",olha,{passive:true});olha();
 })();
 </script>
 </body>
