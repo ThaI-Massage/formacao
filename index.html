@@ -387,6 +387,43 @@ body{background:
 @media (prefers-reduced-motion:reduce){.neve{display:none}}
 </style>
 <!-- /NATAL -->
+<style id="natal-presentes">
+/* NATAL: bônus viram presentes que abrem quando aparecem na tela */
+.deliverable-card{border:1px dashed rgba(224,176,85,.45);align-items:center}
+.presente{position:relative;width:70px;height:78px;flex-shrink:0;animation:balanca 3s ease-in-out infinite}
+.presente.p1{--cor:#C8102E;--cor2:#A50D26;--fita:#F3D79A}
+.presente.p2{--cor:#1E7A4C;--cor2:#17633D;--fita:#E8343F}
+.presente.p3{--cor:#E0B055;--cor2:#C99A3E;--fita:#C8102E}
+.presente .caixa{position:absolute;left:8px;right:8px;bottom:0;height:42px;border-radius:5px;
+  background:linear-gradient(90deg,transparent 43%,var(--fita) 43%,var(--fita) 57%,transparent 57%),var(--cor)}
+.presente .tampa{position:absolute;left:3px;right:3px;bottom:40px;height:14px;border-radius:4px;z-index:2;
+  background:linear-gradient(90deg,transparent 43%,var(--fita) 43%,var(--fita) 57%,transparent 57%),var(--cor2);
+  transform-origin:0% 100%}
+.presente .tampa::before,.presente .tampa::after{content:"";position:absolute;bottom:12px;width:13px;height:10px;
+  border:3px solid var(--fita);border-radius:50%}
+.presente .tampa::before{left:calc(50% - 16px);transform:rotate(-25deg)}
+.presente .tampa::after{left:calc(50% + 0px);transform:rotate(25deg)}
+.presente .mimo{position:absolute;left:50%;bottom:20px;z-index:1;font-size:24px;color:#FFE9B0;
+  transform:translate(-50%,0) scale(.3);opacity:0;text-shadow:0 0 12px rgba(243,215,154,.8)}
+.reveal.visible .presente .tampa{animation:abre .7s ease-out .5s forwards}
+.reveal.visible .presente .mimo{animation:sai .7s ease-out .8s forwards}
+@keyframes abre{to{transform:translate(-10px,-14px) rotate(-38deg)}}
+@keyframes sai{to{transform:translate(-50%,-30px) scale(1);opacity:1}}
+@keyframes balanca{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-5deg)}90%{transform:rotate(5deg)}95%{transform:rotate(-3deg)}}
+/* luzinhas de Natal embaixo da faixa */
+.luzes{display:flex;justify-content:space-between;padding:0 6px;height:16px;background:#0A1A13;
+  background-image:linear-gradient(#2d4a3a,#2d4a3a);background-size:100% 1px;background-repeat:no-repeat;background-position:0 3px}
+.luzes i{width:7px;height:10px;margin-top:4px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);
+  box-shadow:0 0 8px var(--c);animation:pisca 1.4s ease-in-out infinite alternate}
+.luzes i:nth-child(4n+1){--c:#FF3B47}.luzes i:nth-child(4n+2){--c:#F3D79A;animation-delay:.35s}
+.luzes i:nth-child(4n+3){--c:#3DDC84;animation-delay:.7s}.luzes i:nth-child(4n){--c:#FFFFFF;animation-delay:1.05s}
+@keyframes pisca{from{opacity:.35;box-shadow:none}to{opacity:1}}
+/* toques de Natal */
+.section-label::before{content:"★ ";color:#E8343F}
+.hero-img-frame{border-color:#B3202A}
+.price-card.plano-anual{border-color:#C8102E;box-shadow:0 0 0 4px rgba(224,176,85,.25),0 22px 56px rgba(200,16,46,.25)}
+@media (prefers-reduced-motion:reduce){.presente,.luzes i{animation:none}.presente .mimo{opacity:1;transform:translate(-50%,-30px) scale(1)}.presente .tampa{transform:translate(-10px,-14px) rotate(-38deg)}}
+</style>
 
 </head>
 
@@ -394,6 +431,7 @@ body{background:
     <header class="sticky-header">
         <div class="top-bar"><b>PROMOÇÃO DE NATAL</b> &nbsp;·&nbsp; 12x de R$ 10,03 &nbsp;·&nbsp; <span class="bf-prazo">termina em&nbsp;<span id="bf-relogio">—</span></span>
             </div>
+        <div class="luzes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <nav class="navbar">
             <div class="container">
                 <div class="nav-logo"><span class="gradient-text">Arnoldo Benkentein</span> Massage</div>
@@ -658,54 +696,54 @@ body{background:
     <hr class="neon-divider">
     <section class="section bg-alt">
         <div class="container">
-            <div class="section-header reveal"><span class="section-label">Presentes para você</span>
-                <h2 class="section-title">Bônus <span class="gradient-text">Exclusivos</span></h2>
+            <div class="section-header reveal"><span class="section-label">Embaixo da árvore</span>
+                <h2 class="section-title">Seus <span class="gradient-text">presentes</span></h2>
                 <p class="section-subtitle">Garantindo sua vaga hoje, você ainda recebe:</p>
             </div>
             <div class="deliverable-grid">
                 <div class="glass deliverable-card reveal">
-                    <div class="deliverable-icon" style="background:rgba(91,124,83,0.1);color:var(--primary);"><i
-                            class="fas fa-chair"></i></div>
+                    <div class="presente p1" aria-hidden="true"><span class="mimo"><i
+                            class="fas fa-chair"></i></span><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Curso Quick Thai Massage</h3>
                         <p>Thai Massage na cadeira, para atendimentos rápidos em empresas e eventos. Já foi vendido como curso separado; aqui vem junto.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal" style="transition-delay:0.1s">
-                    <div class="deliverable-icon" style="background:rgba(198,142,98,0.1);color:var(--secondary);"><i
-                            class="fas fa-spa"></i></div>
+                    <div class="presente p2" aria-hidden="true"><span class="mimo"><i
+                            class="fas fa-spa"></i></span><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Curso Pha Khao Maa</h3>
                         <p>A técnica com o tecido tailandês, que encanta o cliente. Já foi vendido como curso separado; aqui vem junto.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal">
-                    <div class="deliverable-icon" style="background:rgba(91,124,83,0.1);color:var(--primary);"><i
-                            class="fas fa-book-open"></i></div>
+                    <div class="presente p3" aria-hidden="true"><span class="mimo"><i
+                            class="fas fa-book-open"></i></span><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>E-book das Linhas Sen</h3>
                         <p>As linhas de energia da Thai Massage explicadas, para consultar quando quiser.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal" style="transition-delay:0.1s">
-                    <div class="deliverable-icon" style="background:rgba(198,142,98,0.1);color:var(--secondary);"><i
-                            class="fab fa-whatsapp"></i></div>
+                    <div class="presente p1" aria-hidden="true"><span class="mimo"><i
+                            class="fab fa-whatsapp"></i></span><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Grupo Exclusivo de Alunos</h3>
                         <p>Dicas e promoções que só os alunos recebem.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal">
-                    <div class="deliverable-icon" style="background:rgba(198,142,98,0.1);color:var(--secondary);"><i
-                            class="fas fa-ticket-alt"></i></div>
+                    <div class="presente p2" aria-hidden="true"><span class="mimo"><i
+                            class="fas fa-ticket-alt"></i></span><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Desconto em Presenciais</h3>
                         <p>Cupom exclusivo para quem deseja aprofundar a prática em nossos cursos presenciais.</p>
                     </div>
                 </div>
                 <div class="glass deliverable-card reveal" style="transition-delay:0.1s">
-                    <div class="deliverable-icon" style="background:rgba(91,124,83,0.1);color:var(--primary);"><i
-                            class="fas fa-mobile-alt"></i></div>
+                    <div class="presente p3" aria-hidden="true"><span class="mimo"><i
+                            class="fas fa-mobile-alt"></i></span><span class="caixa"></span><span class="tampa"></span></div>
                     <div>
                         <h3>Aplicativo com as Manobras e Apostilas</h3>
                         <p>Consulte as manobras e as apostilas do curso direto no celular, sempre que precisar.</p>
