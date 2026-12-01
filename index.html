@@ -221,18 +221,18 @@
     <script
         type="application/ld+json"> { "@context": "https://schema.org", "@type": "Course", "name": "Curso de Thai Massage", "description": "Curso completo de Massagem Tailandesa.", "provider": { "@type": "Person", "name": "Arnoldo Benkenstein" } } </script>
 <!-- ============================================================
-     CARA DE BLACK FRIDAY — bloco único, some inteiro em 30/11/2026.
-     Para tirar: apagar daqui ate a marca de fim da Black Friday.
+     TEMA ESCURO E DOURADO (veio da Black November; no Natal o fundo fica verde).
+     
      Não mexe em preço, link de checkout nem estrutura da página:
      só troca as cores (as variáveis do :root) e acrescenta o
      contador, o selo do hero e as fitas dos cartões.
      ============================================================ -->
 <style id="bf-tema">
 :root{
-  --bg-body:#0C0A09; --bg-card:#17120F; --bg-card-hover:#1F1813;
+  --bg-body:#0A1A13; --bg-card:#13291F; --bg-card-hover:#1A3528;
   --primary:#E0B055; --secondary:#C68E62; --accent:#8A7556;
   --text-main:#F7F2E8; --text-secondary:#C3B8A6; --text-muted:#8A8073;
-  --white:#17120F;
+  --white:#13291F;
   --shadow-soft:0 14px 40px rgba(0,0,0,.55);
   --bf-ouro:#E0B055; --bf-ouro-claro:#F3D79A; --bf-risco:#D4756A;
 }
@@ -242,7 +242,7 @@ body{background:
   var(--bg-body)}
 .glass{border-color:rgba(224,176,85,.16)}
 .glass:hover{border-color:var(--bf-ouro);box-shadow:0 18px 46px rgba(224,176,85,.14)}
-.navbar{background:rgba(12,10,9,.92);border-bottom:1px solid rgba(224,176,85,.18)}
+.navbar{background:rgba(10,26,19,.92);border-bottom:1px solid rgba(224,176,85,.18)}
 .nav-links a{color:var(--text-secondary)}
 .nav-cta{background:var(--bf-ouro);color:#15100C;box-shadow:0 6px 18px rgba(224,176,85,.3)}
 .nav-cta:hover{background:var(--bf-ouro-claro);color:#15100C}
@@ -259,9 +259,9 @@ body{background:
 .bf-selo{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:9px 18px;
   border-radius:50px;background:linear-gradient(135deg,#E0B055,#F3D79A);color:#15100C;
   font-weight:900;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}
-.hero-img-frame{border-color:#17120F}
-.hero-quote{background:#17120F;border-color:rgba(224,176,85,.18)}
-.hero-stats{background:#17120F;border:1px solid rgba(224,176,85,.14)}
+.hero-img-frame{border-color:#13291F}
+.hero-quote{background:#13291F;border-color:rgba(224,176,85,.18)}
+.hero-stats{background:#13291F;border:1px solid rgba(224,176,85,.14)}
 
 /* botões */
 .cta-btn{background:linear-gradient(135deg,#E0B055,#C68E62);color:#15100C;
@@ -275,27 +275,27 @@ body{background:
 /* seções e detalhes */
 .section-label{color:var(--bf-ouro)}
 .neon-divider{background:rgba(224,176,85,.14)}
-.bg-alt{background:#0A0807}
-.faq-item{background:#17120F;border-color:rgba(224,176,85,.12)}
-.testimonial-card{background:#17120F;border-color:rgba(224,176,85,.12)}
+.bg-alt{background:#08150F}
+.faq-item{background:#13291F;border-color:rgba(224,176,85,.12)}
+.testimonial-card{background:#13291F;border-color:rgba(224,176,85,.12)}
 .trust-pill{background:rgba(224,176,85,.07);border-color:rgba(224,176,85,.2);color:var(--text-secondary)}
 .guarantee-banner{background:rgba(224,176,85,.05);border-color:var(--bf-ouro)}
-.guarantee-banner:hover{background:#17120F}
+.guarantee-banner:hover{background:#13291F}
 .guarantee-banner-icon{color:var(--bf-ouro)}
 .footer{border-top-color:rgba(224,176,85,.14)}
 .footer-socials a{background:rgba(224,176,85,.08);border-color:rgba(224,176,85,.18);color:var(--text-secondary)}
 .footer-socials a:hover{background:var(--bf-ouro);border-color:var(--bf-ouro);color:#15100C}
-.module-img::after,.forma-img::after{background:linear-gradient(to top,#17120F,transparent 60%)}
+.module-img::after,.forma-img::after{background:linear-gradient(to top,#13291F,transparent 60%)}
 .audience-icon.teal,.audience-icon.blue{background:rgba(224,176,85,.1);color:var(--bf-ouro)}
 .audience-icon.magenta{background:rgba(198,142,98,.12);color:var(--secondary)}
 .audience-icon.purple{background:rgba(138,117,86,.14);color:var(--accent)}
 .tag-teal{background:var(--bf-ouro);color:#15100C}
 
-/* cartões de preço: fita de Black Friday nos dois planos em promoção */
-.price-card{background:#17120F}
+/* cartões de preço: fita de Natal no plano anual */
+.price-card{background:#13291F}
 .price-card.featured{border-color:var(--bf-ouro);box-shadow:0 22px 56px rgba(224,176,85,.18)}
 .price-card.premium{border-color:rgba(198,142,98,.6)}
-.price-badge.secondary{background:#17120F;border-color:rgba(224,176,85,.35);color:var(--bf-ouro-claro)}
+.price-badge.secondary{background:#13291F;border-color:rgba(224,176,85,.35);color:var(--bf-ouro-claro)}
 .price-badge.primary{background:linear-gradient(135deg,#E0B055,#F3D79A);color:#15100C}
 .price-card .amount,.price-card .currency,.price-card .cents,.price-card .gradient-text{color:var(--bf-ouro-claro)}
 .price-card p s{color:var(--bf-risco);text-decoration-thickness:2px;opacity:.95}
@@ -306,10 +306,9 @@ body{background:
 .pricing-grid .price-card:nth-child(2){padding-top:54px}
 .pricing-grid .price-card:nth-child(1)::before,
 .pricing-grid .price-card:nth-child(2)::before{
-  content:"BLACK NOVEMBER · 50% OFF";position:absolute;top:18px;left:50%;transform:translateX(-50%);
-  background:#000;color:var(--bf-ouro-claro);border:1px solid rgba(224,176,85,.55);
+  content:"PROMOÇÃO DE NATAL";position:absolute;top:18px;left:50%;transform:translateX(-50%);
+  background:#B3202A;color:#fff;border:1px solid rgba(243,215,154,.6);
   padding:5px 14px;border-radius:50px;font-size:10.5px;font-weight:900;letter-spacing:.14em;white-space:nowrap}
-.pricing-grid .price-card:nth-child(2)::before{content:"BLACK NOVEMBER · 34% OFF"}
 
 /* o botão do vitalício vem com verde no style do HTML: aqui ele entra no dourado */
 .price-card.featured .cta-btn{background:linear-gradient(135deg,#E0B055,#F3D79A)!important;
@@ -328,7 +327,7 @@ body{background:
   .pricing-grid .price-card:nth-child(2)::before{font-size:9.5px;padding:5px 11px}
 }
 /* CAIXA DA OFERTA NO HERO — a pessoa vê o preço antes de rolar */
-.bf-oferta{margin:0 0 32px;padding:22px 24px;border-radius:22px;background:#17120F;
+.bf-oferta{margin:0 0 32px;padding:22px 24px;border-radius:22px;background:#13291F;
   border:1px solid rgba(224,176,85,.45);box-shadow:0 18px 46px rgba(0,0,0,.5)}
 .bf-oferta-topo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 .bf-oferta-tag{background:linear-gradient(135deg,#E0B055,#F3D79A);color:#15100C;font-weight:900;
@@ -373,13 +372,27 @@ body{background:
 .price-card.plano-anual .cta-btn-secondary{background:linear-gradient(135deg,#E0B055,#F3D79A);color:#15100C;border-color:transparent;box-shadow:0 12px 30px rgba(224,176,85,.35)}
 .price-card.plano-anual .cta-btn-secondary:hover{background:linear-gradient(135deg,#F3D79A,#FFF0C9)}
 </style>
-<!-- /BLACK FRIDAY -->
+<!-- /TEMA ESCURO -->
+<style id="natal-tema">
+/* NATAL 2026 (01/12 a 20/12): vermelho natalino nas faixas, neve caindo, prazo real 20/12 */
+.top-bar{background:#B3202A;color:#FFE9B0;border-bottom:2px solid #E0B055}
+.top-bar b{color:#fff}
+.bf-selo{background:linear-gradient(135deg,#C8102E,#8E1520);color:#fff;border:1px solid rgba(243,215,154,.7)}
+.bf-oferta{border:2px solid #C8102E;box-shadow:0 0 0 4px rgba(224,176,85,.18),0 18px 46px rgba(0,0,0,.5)}
+.bf-oferta-tag{background:linear-gradient(135deg,#C8102E,#8E1520);color:#fff}
+.natal-presente{display:block;margin-top:12px;text-align:center;font-size:15px;color:#FFE9B0;text-decoration:underline}
+.neve{position:fixed;inset:0;pointer-events:none;z-index:99;overflow:hidden}
+.neve i{position:absolute;top:-12px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.75;animation:cair linear infinite}
+@keyframes cair{to{transform:translateY(105vh) translateX(30px)}}
+@media (prefers-reduced-motion:reduce){.neve{display:none}}
+</style>
+<!-- /NATAL -->
 
 </head>
 
 <body>
     <header class="sticky-header">
-        <div class="top-bar"><b>BLACK NOVEMBER</b> &nbsp;·&nbsp; até 50% de desconto &nbsp;·&nbsp; <span class="bf-prazo">termina em&nbsp;<span id="bf-relogio">—</span></span>
+        <div class="top-bar"><b>PROMOÇÃO DE NATAL</b> &nbsp;·&nbsp; 12x de R$ 10,03 &nbsp;·&nbsp; <span class="bf-prazo">termina em&nbsp;<span id="bf-relogio">—</span></span>
             </div>
         <nav class="navbar">
             <div class="container">
@@ -394,7 +407,7 @@ body{background:
         <div class="container">
             <div class="hero-grid">
                 <div>
-                    <div class="bf-selo">BLACK NOVEMBER · ATÉ 50% OFF</div>
+                    <div class="bf-selo">PROMOÇÃO DE NATAL · ATÉ 20/12</div>
                     <div class="hero-badge"><span class="dot"></span> Curso Online — Acesso Imediato</div>
                     <h1>Do Zero ao Atendimento <span class="gradient-text">High-Ticket</span> com <span class="gradient-text">Thai Massage</span></h1>
                     <div class="hero-img-wrapper hero-img-mobile" style="margin-bottom: 48px;">
@@ -411,7 +424,7 @@ body{background:
                     </p>
                     <div class="bf-oferta">
                         <div class="bf-oferta-topo">
-                            <span class="bf-oferta-tag">BLACK NOVEMBER</span>
+                            <span class="bf-oferta-tag">NATAL</span>
                             <span class="bf-oferta-prazo bf-prazo">termina em <b id="bf-relogio2">—</b></span>
                         </div>
                         <div class="bf-unica">
@@ -420,6 +433,7 @@ body{background:
                             <span class="bf-avista">ou R$ 97 à vista no Pix</span>
                         </div>
                         <a href="#investimento" class="cta-btn"><i class="fas fa-bolt"></i> <span>COMEÇAR AGORA — <span style="white-space:nowrap">12x de R$ 10,03</span></span></a>
+                        <a href="https://presente.massagemthai.com.br" class="natal-presente">Quer dar de presente de Natal? Clique aqui</a>
                     </div>
                     <div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:40px;"><a href="#investimento"
                             class="cta-btn"><i class="fas fa-play-circle"></i> Começar Agora</a></div>
@@ -1124,38 +1138,23 @@ body{background:
 
 <script id="bf-relogio-js">
 (function(){
-  // 48 HORAS POR VISITANTE (11/11/2026). Antes era uma janela de 2 dias igual
-  // para todos que reiniciava sozinha (29/10). Agora: na 1a visita grava no
-  // localStorage quando termina; recarregar a pagina NAO reinicia. Sem
-  // localStorage (aba anonima, bloqueio), conta 48 h a partir do carregamento.
-  var JANELA=48*3600*1000;
-  var CHAVE="bf_expira_v1";
-  var FIM_REAL=Date.parse("2026-11-30T23:59:59-03:00");  // fim da promocao
-  var expira=0;
-  try{ expira=parseInt(localStorage.getItem(CHAVE),10)||0; }catch(e){}
-  if(!expira){
-    expira=Date.now()+JANELA;
-    try{ localStorage.setItem(CHAVE,String(expira)); }catch(e){}
-  }
-  if(expira>FIM_REAL) expira=FIM_REAL;  // nunca passa do fim real da promocao
-  var alvos=["bf-relogio","bf-relogio2"];
-  function dd(n){return n<10?"0"+n:""+n}
-  var timer;
+  // NATAL 2026: prazo real e igual para todos, 20/12/2026 23:59 (Brasília)
+  var FIM=Date.parse("2026-12-20T23:59:59-03:00");
+  var alvos=["bf-relogio","bf-relogio2"]; function dd(n){return n<10?"0"+n:""+n} var timer;
   function pinta(){
-    var ms=expira-Date.now();
-    if(ms<=0){
-      // acabou: nada de numero negativo, a frase toma o lugar do "termina em"
-      var cx=document.querySelectorAll(".bf-prazo");
-      for(var i=0;i<cx.length;i++) cx[i].textContent="Oferta encerrada em breve";
-      clearInterval(timer); return;
-    }
-    var s=Math.floor(ms/1000), d=Math.floor(s/86400), hh=Math.floor(s%86400/3600),
-        mm=Math.floor(s%3600/60), ss=s%60;
-    var txt = d>0 ? (d+(d>1?" dias ":" dia ")+dd(hh)+":"+dd(mm)+":"+dd(ss))
-                  : (dd(hh)+":"+dd(mm)+":"+dd(ss));
-    alvos.forEach(function(id){var e=document.getElementById(id); if(e) e.textContent=" "+txt});
+    var ms=FIM-Date.now();
+    if(ms<=0){var cx=document.querySelectorAll(".bf-prazo");for(var i=0;i<cx.length;i++)cx[i].textContent="Promoção de Natal encerrada";clearInterval(timer);return}
+    var s=Math.floor(ms/1000),d=Math.floor(s/86400),hh=Math.floor(s%86400/3600),mm=Math.floor(s%3600/60),ss=s%60;
+    var txt=d>0?(d+(d>1?" dias ":" dia ")+dd(hh)+":"+dd(mm)+":"+dd(ss)):(dd(hh)+":"+dd(mm)+":"+dd(ss));
+    alvos.forEach(function(id){var e=document.getElementById(id);if(e)e.textContent=" "+txt});
   }
-  timer=setInterval(pinta,1000); pinta();
+  timer=setInterval(pinta,1000);pinta();
+  // neve leve (36 flocos)
+  var n=document.createElement("div");n.className="neve";n.setAttribute("aria-hidden","true");
+  for(var k=0;k<36;k++){var f=document.createElement("i");var z=2+Math.random()*5;
+    f.style.cssText="left:"+(Math.random()*100)+"%;width:"+z+"px;height:"+z+"px;animation-duration:"+(7+Math.random()*9)+"s;animation-delay:-"+(Math.random()*16)+"s;opacity:"+(.35+Math.random()*.5);
+    n.appendChild(f)}
+  document.body.appendChild(n);
 })();
 </script>
 </body>
