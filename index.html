@@ -386,7 +386,16 @@ body{background:
 @keyframes cair{to{transform:translateY(105vh) translateX(30px)}}
 @media (prefers-reduced-motion:reduce){.neve{display:none}}
 </style>
-<!-- /NATAL --><style id="zap-discreto">.whatsapp-float{width:42px!important;height:42px!important;font-size:20px!important;opacity:.45;animation:none!important;box-shadow:none!important;bottom:16px!important;right:16px!important}.whatsapp-float:hover{opacity:1}</style>
+<!-- /NATAL --><style id="barra-presente-css">
+#barra-presente{position:fixed;left:0;right:0;bottom:0;z-index:98;display:flex;align-items:center;justify-content:center;gap:12px;
+  padding:10px 44px 10px 14px;background:#B3202A;border-top:2px solid #E0B055;color:#fff;font-size:15px;font-weight:600;
+  transform:translateY(110%);transition:transform .4s ease}
+#barra-presente.mostra{transform:translateY(0)}
+#barra-presente a.ver{background:#F3D79A;color:#15100C;padding:7px 16px;border-radius:50px;font-weight:800;text-decoration:none;white-space:nowrap}
+#barra-presente button{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:6px;opacity:.8}
+body.com-barra .whatsapp-float{bottom:72px!important}
+body.com-barra .floating-cta{bottom:78px}
+</style><style id="zap-discreto">.whatsapp-float{width:42px!important;height:42px!important;font-size:20px!important;opacity:.45;animation:none!important;box-shadow:none!important;bottom:16px!important;right:16px!important}.whatsapp-float:hover{opacity:1}</style>
 <style id="natal-faixa">
 .faixa-natal{position:relative;height:112px;overflow:hidden;background:linear-gradient(#08150F,#0E2419);border-top:2px solid #B3202A;border-bottom:2px solid #E0B055}
 .faixa-presentes{position:absolute;left:0;right:0;bottom:4px;width:100%;height:90px}
@@ -1209,6 +1218,21 @@ body{background:
     f.style.cssText="left:"+(Math.random()*100)+"%;width:"+z+"px;height:"+z+"px;animation-duration:"+(7+Math.random()*9)+"s;animation-delay:-"+(Math.random()*16)+"s;opacity:"+(.35+Math.random()*.5);
     n.appendChild(f)}
   document.body.appendChild(n);
+})();
+</script>
+
+<div id="barra-presente" role="region" aria-label="Presente de Natal">
+  <span>Dê de presente de Natal</span>
+  <a class="ver" href="https://presente.massagemthai.com.br">Ver como</a>
+  <button type="button" aria-label="Fechar">&times;</button>
+</div>
+<script>
+(function(){
+  var b=document.getElementById("barra-presente"),fechou=false;
+  try{fechou=sessionStorage.getItem("barraPresente")==="x"}catch(e){}
+  b.querySelector("button").onclick=function(){b.classList.remove("mostra");document.body.classList.remove("com-barra");fechou=true;try{sessionStorage.setItem("barraPresente","x")}catch(e){}};
+  function olha(){if(fechou)return;var on=scrollY>window.innerHeight*1.2;b.classList.toggle("mostra",on);document.body.classList.toggle("com-barra",on)}
+  addEventListener("scroll",olha,{passive:true});olha();
 })();
 </script>
 </body>
